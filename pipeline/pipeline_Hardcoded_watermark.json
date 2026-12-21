@@ -175,6 +175,14 @@
 				}
 			}
 		],
+		"variables": {
+			"count": {
+				"type": "String"
+			},
+			"test": {
+				"type": "Integer"
+			}
+		},
 		"annotations": []
 	}
 }
