@@ -44,7 +44,11 @@
 				"inputs": [
 					{
 						"referenceName": "DS_AzureSqlTable",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"schema": "dbo",
+							"table_name": "Products"
+						}
 					}
 				],
 				"outputs": [
