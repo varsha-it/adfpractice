@@ -1,0 +1,16 @@
+{
+	"name": "dec21",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8da98f9c-7f3c-48a7-9e72-7530231c32cd",
+		"tenantId": "d84a1778-62a5-4076-822a-7d20221478d6"
+	}
+}
